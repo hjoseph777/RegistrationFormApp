@@ -157,9 +157,9 @@ Store device screenshots in `docs/screenshots/`. For example, after saving `docs
 ![Android Home running app](docs/screenshots/android-home.png)
 ```
 
-Live screenshot (will render if the file exists):
+Live screenshot (rendered smaller):
 
-![App running on Android](screenshot.png)
+<img src="screenshot.png" alt="App running on Android" width="400" />
 
 Tips:
 - Use PNG for clarity; keep width under ~1200px for GitHub.
