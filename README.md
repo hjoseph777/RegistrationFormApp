@@ -151,17 +151,9 @@ RegistrationFormApp
 | 📝 | Docs | [`README.md`](README.md) | Documentation |
 
 ## Screenshots
-Store device screenshots in `docs/screenshots/`. For example, after saving `docs/screenshots/android-home.png`, embed it here:
 
-```markdown
-![Android Home running app](docs/screenshots/android-home.png)
 ```
-
-Live screenshot (rendered smaller):
-
+Live screenshot from an Android device:
+```
 <img src="screenshot.png" alt="App running on Android" width="400" />
-
-Tips:
-- Use PNG for clarity; keep width under ~1200px for GitHub.
-- If the image looks too large in the README, add a smaller variant (e.g., `android-home@800w.png`).
 
