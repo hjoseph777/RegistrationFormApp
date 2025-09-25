@@ -9,7 +9,7 @@
 - Routing: File‑based via `expo-router`
 
 ## Overview
-Lab2Mobile focuses on building and simplifying a reusable registration form component. Demonstrating a single `useState` object (`formData`) plus a conditional “Stored Information” display block. 
+Lab2Mobile focuses on building and simplifying a reusable registration form component. It demonstrates a single `useState` object (`formData`) plus a conditional “Stored Information” display block.
 
 ## Important: Where your form code lives
 - The form component is in `components/registration-form.tsx` and uses a single React `useState` hook to manage `{ name, email, password }`.
@@ -26,7 +26,7 @@ An interactive, click on collapsible view of the codebase. Click file names to o
       - 📄 [`modal.tsx`](app/modal.tsx) – Example modal screen
       - 📁 <strong>(tabs)</strong>
          - 📄 [`_layout.tsx`](app/(tabs)/_layout.tsx) – Bottom tab navigator config
-         - 🏠 [`index.tsx`](app/(tabs)/index.tsx) – Home/tab screen embedding `RegistrationForm` (currently imported from [`components/)
+         - 🏠 [`index.tsx`](app/(tabs)/index.tsx) – Home/tab screen embedding `RegistrationForm`
          - 🔍 [`explore.tsx`](app/(tabs)/explore.tsx) – Explore screen
 </details>
 
@@ -34,9 +34,9 @@ An interactive, click on collapsible view of the codebase. Click file names to o
    <summary><strong>components/ – Reusable UI</strong></summary>
 
    - 📁 <strong>components</strong>
-      - ️ [`parallax-scroll-view.tsx`](components/parallax-scroll-view.tsx) – Parallax header wrapper
-      - 📝 [`registration-form.tsx`](components/registration-form.tsx) – Simplified registration form (single state object + display)
-            - ✨ [`themed-text.tsx`](components/themed-text.tsx) – Theme aware text
+   - ️ [`parallax-scroll-view.tsx`](components/parallax-scroll-view.tsx) – Parallax header wrapper
+   - 📝 [`registration-form.tsx`](components/registration-form.tsx) – Simplified registration form (single state object + display)
+   - ✨ [`themed-text.tsx`](components/themed-text.tsx) – Theme aware text
       - 🎨 [`themed-view.tsx`](components/themed-view.tsx) – Theme aware container
       - 🔔 [`haptic-tab.tsx`](components/haptic-tab.tsx) – Haptic feedback for tabs
       - 🔗 [`external-link.tsx`](components/external-link.tsx) – External URL opener
@@ -109,6 +109,9 @@ RegistrationFormApp
 ├── 📁 assets/
 │   └── 🖼️ images/                   # Icons, splash, logos
 │
+├── 📁 docs/
+│   └── 🖼️ screenshots/              # Project screenshots for README
+│
 ├── 📁 scripts/
 │   └── 🛠️ reset-project.js          # Reset scaffold utility
 │
@@ -146,4 +149,19 @@ RegistrationFormApp
 | 🧾 | Config | [`tsconfig.json`](tsconfig.json) | TypeScript compiler config |
 | 🔍 | Config | [`eslint.config.js`](eslint.config.js) | Lint rules |
 | 📝 | Docs | [`README.md`](README.md) | Documentation |
+
+## Screenshots
+Store device screenshots in `docs/screenshots/`. For example, after saving `docs/screenshots/android-home.png`, embed it here:
+
+```markdown
+![Android Home running app](docs/screenshots/android-home.png)
+```
+
+Live screenshot (will render if the file exists):
+
+![App running on Android](screenshot.png)
+
+Tips:
+- Use PNG for clarity; keep width under ~1200px for GitHub.
+- If the image looks too large in the README, add a smaller variant (e.g., `android-home@800w.png`).
 
